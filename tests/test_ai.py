@@ -1,0 +1,50 @@
+import pytest
+import requests
+
+from swiftship import ai, write_up
+
+
+@pytest.fixture
+def facts(full):
+    return write_up.root_cause(full, write_up.top_exceptions(full)[0])  # ORD-1019
+
+
+def test_an_answer_with_the_right_values_is_used(facts):
+    answer = ("ORD-1019 arrived five days late, on December 14, 2026. It sat at Reno NV for 124 hours with Meridian Cargo. "
+              "You owe the customer $1,445.04.")
+    assert ai.diagnose(facts, lambda f: answer)[0] == answer
+
+
+@pytest.mark.parametrize("answer,wrong", [
+    ("ORD-1019 costs $1,445.", "$1445"), ("ORD-1016 is late.", "ORD-1016"), ("INV-5099 is wrong.", "INV-5099"),
+    ("It was six days late.", "6"), ("It arrived on 15 Dec.", "15"), ("Kestrel Express lost it.", "Kestrel Express")])
+def test_a_wrong_value_means_the_template_stays(facts, answer, wrong):
+    text, note = ai.diagnose(facts, lambda f: answer)
+    assert text == "" and note.endswith(f"Not in the records: {wrong}.")
+
+
+def test_no_answer_means_the_template_stays(facts, monkeypatch):
+    def fail(*args, **kwargs):
+        raise requests.ConnectionError
+    monkeypatch.setattr(requests, "post", fail)
+    assert ai.diagnose(facts, lambda f: ai.ask(f, "key")) == ("", "The AI service did not answer, so this is the template.")
+
+
+@pytest.mark.parametrize("status,steps", [("incomplete", [{"type": "thought"}]), ("completed", [])])
+def test_half_an_answer_is_not_used(monkeypatch, status, steps):
+    reply(monkeypatch, {"status": status, "steps": steps})
+    with pytest.raises(ValueError):
+        ai.ask("facts", "key")
+
+
+def test_the_answer_is_read_without_the_thinking(monkeypatch):
+    reply(monkeypatch, {"status": "completed", "steps": [
+        {"type": "thought", "summary": []}, {"type": "model_output", "content": [{"type": "text", "text": "It was late."}]}]})
+    assert ai.ask("facts", "key") == "It was late."
+
+
+def reply(monkeypatch, body):
+    answer = requests.Response()
+    answer.status_code = 200
+    answer.json = lambda: body
+    monkeypatch.setattr(requests, "post", lambda *args, **kwargs: answer)

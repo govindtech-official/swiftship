@@ -1,0 +1,18 @@
+To: Billing team, Kestrel Express
+Subject: Dispute of $579.17 on 6 invoices
+
+Hello,
+
+We checked your December invoices against our orders and contracted rates. We are disputing $579.17 in total:
+
+- INV-5029, order ORD-1026: billed $230.32 (EUR 213.26); this shipment was already billed on INV-5028. Disputed: $230.32
+- INV-5013, order ORD-1012: billed $383.85 (EUR 355.42); contracted rate is $270.32. Disputed: $113.53
+- INV-5046, order ORD-1043: billed $99.59; this order was cancelled, but your tracking shows a delivery on 17 December 2026. Please send the pickup request and proof of delivery. Disputed: $99.59
+- INV-5007, order ORD-1007: billed $242.59; contracted rate is $179.70. Disputed: $62.89
+- INV-5031, order ORD-1028: billed $243.15; contracted rate is $199.30. Disputed: $43.85
+- INV-5005, order ORD-1005: billed $190.03; contracted rate is $161.04. Disputed: $28.99
+
+Please send a credit note for $579.17, or the documents that support these charges, by 05 January 2027. We will hold the disputed amounts until then. Anything on these invoices that we do not dispute will be paid on the normal date.
+
+Regards,
+SwiftShip Logistics, Accounts Payable

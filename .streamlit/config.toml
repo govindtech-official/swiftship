@@ -1,0 +1,16 @@
+[theme]
+base = "light"
+primaryColor = "#17573F"
+backgroundColor = "#D8DEDA"
+secondaryBackgroundColor = "#FDFEFC"
+textColor = "#1B1E1C"
+borderColor = "#A9B6AE"
+baseRadius = "2px"
+font = "Libre Franklin:https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@400;500;600;700;800&display=swap"
+codeFont = "Courier Prime:https://fonts.googleapis.com/css2?family=Courier+Prime:wght@400;700&display=swap"
+
+[browser]
+gatherUsageStats = false
+
+[client]
+toolbarMode = "minimal"

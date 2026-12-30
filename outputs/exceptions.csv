@@ -1,0 +1,51 @@
+order_id,invoice_id,type,subtype,carrier,tier,customer,impact_usd,state,detail
+ORD-1019,,SLA breach,delivered late,MRC,Enterprise,Corvid Electronics,1445.04,Open,"Promised by the end of 09 Dec 2026, delivered 14 Dec 2026 19:29 UTC: 5 days late. Enterprise penalty on $5,780.16 is $1,445.04."
+ORD-1016,,SLA breach,delivered late,MRC,Enterprise,Alder Medical Supply,1044.16,Open,"Promised by the end of 08 Dec 2026, delivered 11 Dec 2026 17:21 UTC: 3 days late. Enterprise penalty on $6,961.08 is $1,044.16."
+ORD-1024,INV-5060,Orphan or conflict,claim too high,KEX,Standard,Hollis Home Goods,879.35,Open,"INV-5060 claims $900.00, but the late penalty is only $20.65. $879.35 is not supported."
+ORD-1047,,Stalled shipment,stalled,MRC,Enterprise,Brightwater Foods,786.29,Open,"Last update was 'delayed' at 26 Dec 2026 03:00 UTC, 63 hours before the export. A further $786.29 of penalty can still be avoided."
+ORD-1033,,SLA breach,delivered late,BLH,Enterprise,Corvid Electronics,640.15,Open,"Promised by the end of 14 Dec 2026, delivered 16 Dec 2026 11:17 UTC: 2 days late. Enterprise penalty on $6,401.48 is $640.15."
+ORD-1047,,SLA breach,overdue,MRC,Enterprise,Brightwater Foods,524.20,Open,"Promised by the end of 26 Dec 2026, still not delivered at 28 Dec 2026 18:00 UTC: 2 days late. Enterprise penalty on $5,241.95 is $524.20."
+ORD-1022,,Orphan or conflict,contradictory status,KEX,Standard,Granger Auto Parts,385.74,Open,"Delivered at 10 Dec 2026 11:01 UTC, then scanned as 'in transit' at 11 Dec 2026 13:01 UTC. Hold the freight bill of $385.74 until the carrier explains."
+ORD-7703,INV-5063,Orphan or conflict,unknown order,MRC,No order,,341.75,Open,ORD-7703 is not in the ERP. INV-5063 for $341.75 cannot be approved.
+ORD-1048,,SLA breach,overdue,NLN,Standard,Elmfield Books,311.87,Open,"Promised by the end of 23 Dec 2026, still not delivered at 28 Dec 2026 18:00 UTC: 5 days late. Standard penalty on $3,118.69 is $311.87."
+ORD-1044,INV-5047,Orphan or conflict,order in quarantine,KEX,No order,,298.15,Open,The ERP row for ORD-1044 is in quarantine (promised_date 'next Friday' is not a known date format). INV-5047 for $298.15 cannot be approved.
+ORD-1057,,Stalled shipment,stalled,NLN,Standard,Hollis Home Goods,295.86,Open,"Last update was 'delayed' at 26 Dec 2026 13:27 UTC, 52 hours before the export. A further $295.86 of penalty can still be avoided."
+ORD-1037,,SLA breach,delivered late,KEX,Enterprise,Brightwater Foods,291.61,Open,"Promised by the end of 15 Dec 2026, delivered 16 Dec 2026 09:35 UTC: 1 day late. Enterprise penalty on $5,832.16 is $291.61."
+ORD-7702,INV-5062,Orphan or conflict,unknown order,KEX,No order,,268.40,Open,ORD-7702 is not in the ERP. INV-5062 for $268.40 cannot be approved.
+ORD-1026,INV-5029,Billing overcharge,billed twice,KEX,Enterprise,Brightwater Foods,230.32,Open,INV-5029 bills $230.32 for a shipment that was already billed on INV-5028.
+ORD-1032,INV-5035,Orphan or conflict,order in quarantine,MRC,No order,,220.15,Open,The ERP row for ORD-1032 is in quarantine (promised_date '25/12/2026' is not a valid month/day/year date). INV-5035 for $220.15 cannot be approved.
+ORD-1019,INV-5021,Billing overcharge,billed twice,MRC,Enterprise,Corvid Electronics,195.98,Open,INV-5021 bills $195.98 for a shipment that was already billed on INV-5020.
+ORD-1029,INV-5061,Orphan or conflict,claim too high,BLH,Enterprise,Alder Medical Supply,185.00,Open,"INV-5061 claims $185.00, but the order was not late. $185.00 is not supported."
+ORD-1028,,SLA breach,delivered late,KEX,Standard,Hollis Home Goods,166.99,Open,"Promised by the end of 12 Dec 2026, delivered 16 Dec 2026 16:13 UTC: 4 days late. Standard penalty on $2,087.34 is $166.99."
+ORD-1030,INV-5033,Billing overcharge,cancelled order,MRC,Standard,Elmfield Books,165.77,Open,INV-5033 bills $165.77 for a cancelled order.
+ORD-1014,INV-5015,Billing overcharge,cancelled order,NLN,Standard,Granger Auto Parts,152.33,Open,INV-5015 bills $152.33 for a cancelled order.
+ORD-1041,,SLA breach,delivered late,BLH,Standard,Hollis Home Goods,151.08,Open,"Promised by the end of 17 Dec 2026, delivered 20 Dec 2026 15:46 UTC: 3 days late. Standard penalty on $2,517.92 is $151.08."
+ORD-1034,INV-5037,Billing overcharge,above contract,NLN,Standard,Hollis Home Goods,150.06,Open,INV-5037 bills $400.16 against a contracted $250.10: $150.06 too much.
+ORD-1009,INV-5010,Billing overcharge,billed twice,BLH,Enterprise,Corvid Electronics,142.44,Open,INV-5010 bills $142.44 for a shipment that was already billed on INV-5009.
+ORD-1035,,Orphan or conflict,contradictory status,KEX,Standard,Elmfield Books,127.33,Open,"Delivered at 14 Dec 2026 12:14 UTC, then scanned as 'in transit' at 15 Dec 2026 14:14 UTC. Hold the freight bill of $127.33 until the carrier explains."
+ORD-1051,,SLA breach,overdue,BLH,Standard,Dunmore Hardware,126.69,Open,"Promised by the end of 26 Dec 2026, still not delivered at 28 Dec 2026 18:00 UTC: 2 days late. Standard penalty on $3,167.33 is $126.69."
+ORD-1038,INV-5040,Orphan or conflict,order in quarantine,BLH,No order,,120.40,Open,The ERP row for ORD-1038 is in quarantine (order_value_usd 'N/A' is not an amount above zero). INV-5040 for $120.40 cannot be approved.
+ORD-1049,,SLA breach,overdue,BLH,Standard,Elmfield Books,116.22,Open,"Promised by the end of 24 Dec 2026, still not delivered at 28 Dec 2026 18:00 UTC: 4 days late. Standard penalty on $1,452.75 is $116.22."
+ORD-1012,INV-5013,Billing overcharge,above contract,KEX,Enterprise,Corvid Electronics,113.53,Open,INV-5013 bills $383.85 against a contracted $270.32: $113.53 too much.
+ORD-1003,,SLA breach,delivered late,MRC,Standard,Granger Auto Parts,112.33,Open,"Promised by the end of 04 Dec 2026, delivered 06 Dec 2026 18:59 UTC: 2 days late. Standard penalty on $2,808.31 is $112.33."
+ORD-1043,INV-5046,Billing overcharge,cancelled order,KEX,Enterprise,Corvid Electronics,99.59,Open,INV-5046 bills $99.59 for a cancelled order.
+ORD-1040,INV-5043,Billing overcharge,billed twice,NLN,Enterprise,Alder Medical Supply,94.89,Open,INV-5043 bills $94.89 for a shipment that was already billed on INV-5042.
+ORD-1050,,SLA breach,overdue,KEX,Standard,Granger Auto Parts,92.66,Open,"Promised by the end of 25 Dec 2026, still not delivered at 28 Dec 2026 18:00 UTC: 3 days late. Standard penalty on $1,544.40 is $92.66."
+ORD-1021,INV-5023,Billing overcharge,above contract,NLN,Enterprise,Corvid Electronics,88.13,Open,INV-5023 bills $414.53 against a contracted $326.40: $88.13 too much.
+ORD-1007,,SLA breach,delivered late,KEX,Standard,Elmfield Books,70.65,Open,"Promised by the end of 05 Dec 2026, delivered 11 Dec 2026 18:56 UTC: 6 days late. Standard penalty on $706.54 is $70.65."
+ORD-1007,INV-5007,Billing overcharge,above contract,KEX,Standard,Elmfield Books,62.89,Open,INV-5007 bills $242.59 against a contracted $179.70: $62.89 too much.
+ORD-1028,INV-5031,Billing overcharge,above contract,KEX,Standard,Hollis Home Goods,43.85,Open,INV-5031 bills $243.15 against a contracted $199.30: $43.85 too much.
+ORD-1039,INV-5041,Billing overcharge,above contract,NLN,Enterprise,Alder Medical Supply,34.25,Open,INV-5041 bills $262.60 against a contracted $228.35: $34.25 too much.
+ORD-1011,,SLA breach,delivered late,KEX,Standard,Granger Auto Parts,32.59,Open,"Promised by the end of 07 Dec 2026, delivered 08 Dec 2026 10:54 UTC: 1 day late. Standard penalty on $1,629.72 is $32.59."
+ORD-1005,INV-5005,Billing overcharge,above contract,KEX,Standard,Hollis Home Goods,28.99,Open,INV-5005 bills $190.03 against a contracted $161.04: $28.99 too much.
+ORD-1024,,SLA breach,delivered late,KEX,Standard,Hollis Home Goods,20.65,Open,"Promised by the end of 11 Dec 2026, delivered 12 Dec 2026 19:54 UTC: 1 day late. Standard penalty on $1,032.65 is $20.65."
+ORD-1046,,SLA breach,overdue,NLN,Standard,Hollis Home Goods,18.35,Open,"Promised by the end of 25 Dec 2026, still not delivered at 28 Dec 2026 18:00 UTC: 3 days late. Standard penalty on $305.88 is $18.35."
+ORD-1046,,Stalled shipment,stalled,NLN,Standard,Hollis Home Goods,12.24,Open,"Last update was 'delayed' at 25 Dec 2026 15:00 UTC, 75 hours before the export. A further $12.24 of penalty can still be avoided."
+ORD-1011,INV-5059,Orphan or conflict,claim too high,KEX,Standard,Granger Auto Parts,7.41,Open,"INV-5059 claims $40.00, but the late penalty is only $32.59. $7.41 is not supported."
+ORD-1043,,Orphan or conflict,contradictory status,KEX,Enterprise,Corvid Electronics,0.00,Open,"The ERP says cancelled, but tracking shows 'delivered' at 17 Dec 2026 17:42 UTC. No other freight bill is waiting, so no money is added here."
+ORD-1032,,Orphan or conflict,order in quarantine,MRC,No order,,0.00,Open,The ERP row for ORD-1032 is in quarantine (promised_date '25/12/2026' is not a valid month/day/year date). 4 tracking events cannot be matched. No dollar amount can be shown from tracking alone.
+ORD-1038,,Orphan or conflict,order in quarantine,BLH,No order,,0.00,Open,The ERP row for ORD-1038 is in quarantine (order_value_usd 'N/A' is not an amount above zero). 4 tracking events cannot be matched. No dollar amount can be shown from tracking alone.
+ORD-1044,,Orphan or conflict,order in quarantine,KEX,No order,,0.00,Open,The ERP row for ORD-1044 is in quarantine (promised_date 'next Friday' is not a known date format). 4 tracking events cannot be matched. No dollar amount can be shown from tracking alone.
+ORD-7701,,Orphan or conflict,unknown order,BLH,No order,,0.00,Open,ORD-7701 is not in the ERP. 2 tracking events cannot be matched. No dollar amount can be shown from tracking alone.
+ORD-7702,,Orphan or conflict,unknown order,KEX,No order,,0.00,Open,ORD-7702 is not in the ERP. 1 tracking event cannot be matched. No dollar amount can be shown from tracking alone.
+ORD-1048,,Stalled shipment,stalled,NLN,Standard,Elmfield Books,0.00,Open,"Last update was 'delayed' at 25 Dec 2026 11:00 UTC, 79 hours before the export. The late penalty has already reached its limit."

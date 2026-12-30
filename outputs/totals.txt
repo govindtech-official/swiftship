@@ -1,0 +1,23 @@
+TOTAL AT RISK  $10,696.33
+
+BY TYPE
+  SLA breach              16     $5,165.24
+  Orphan or conflict      16     $2,833.68
+  Billing overcharge      14     $1,603.02
+  Stalled shipment         4     $1,094.39
+
+BY CARRIER
+  Meridian Cargo          10     $4,835.67
+  Kestrel Express         21     $3,220.70
+  BlueHaul                 9     $1,481.98
+  Northline Freight       10     $1,157.98
+
+FIXES, MOST MONEY FIRST
+  1. Act on delay alerts before the promised date: $3,975.25 (10 exceptions)
+  2. Hold bills and claims that do not match an order: $2,833.68 (16 exceptions)
+  3. Chase every shipment that goes quiet or passes its date: $2,284.38 (10 exceptions)
+  4. Check every carrier bill against the contract before paying: $1,603.02 (14 exceptions)
+
+LATE  16 of 48 due orders (33.3%)
+  Enterprise               5     $3,945.16
+  Standard                11     $1,220.08

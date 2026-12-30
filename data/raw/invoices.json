@@ -1,0 +1,614 @@
+[
+ {
+  "invoice_id": "INV-5001",
+  "order_id": "ORD-1001",
+  "carrier_code": "KEX",
+  "type": "carrier_charge",
+  "amount": 249.14,
+  "currency": "USD",
+  "invoice_date": "05-Dec-2026"
+ },
+ {
+  "invoice_id": "INV-5002",
+  "order_id": "ORD-1002",
+  "carrier_code": "BLH",
+  "type": "carrier_charge",
+  "amount": 191.68,
+  "currency": "USD",
+  "invoice_date": "2026-12-05"
+ },
+ {
+  "invoice_id": "INV-5003",
+  "order_id": "ORD-1003",
+  "carrier_code": "MRC",
+  "type": "carrier_charge",
+  "amount": 218.91,
+  "currency": "USD",
+  "invoice_date": "05-Dec-2026"
+ },
+ {
+  "invoice_id": "INV-5004",
+  "order_id": "ORD-1004",
+  "carrier_code": "NLN",
+  "type": "carrier_charge",
+  "amount": 229.88,
+  "currency": "USD",
+  "invoice_date": "05-Dec-2026"
+ },
+ {
+  "invoice_id": "INV-5005",
+  "order_id": "ORD-1005",
+  "carrier_code": "KEX",
+  "type": "carrier_charge",
+  "amount": 190.03,
+  "currency": "USD",
+  "invoice_date": "2026-12-06"
+ },
+ {
+  "invoice_id": "INV-5006",
+  "order_id": "ORD-1006",
+  "carrier_code": "MRC",
+  "type": "carrier_charge",
+  "amount": "$296.99",
+  "currency": "USD",
+  "invoice_date": "2026-12-06"
+ },
+ {
+  "invoice_id": "INV-5007",
+  "order_id": "ORD-1007",
+  "carrier_code": "KEX",
+  "type": "carrier_charge",
+  "amount": 242.59,
+  "currency": "USD",
+  "invoice_date": "2026-12-06"
+ },
+ {
+  "invoice_id": "INV-5008",
+  "order_id": "ORD-1008",
+  "carrier_code": "MRC",
+  "type": "carrier_charge",
+  "amount": 108.22,
+  "currency": "USD",
+  "invoice_date": "07-Dec-2026"
+ },
+ {
+  "invoice_id": "INV-5009",
+  "order_id": "ORD-1009",
+  "carrier_code": "BLH",
+  "type": "carrier_charge",
+  "amount": 142.44,
+  "currency": "USD",
+  "invoice_date": "2026-12-07"
+ },
+ {
+  "invoice_id": "INV-5010",
+  "order_id": "ORD-1009",
+  "carrier_code": "BLH",
+  "type": "carrier_charge",
+  "amount": 142.44,
+  "currency": "USD",
+  "invoice_date": "2026-12-10"
+ },
+ {
+  "invoice_id": "INV-5011",
+  "order_id": "ORD-1010",
+  "carrier_code": "BLH",
+  "type": "carrier_charge",
+  "amount": "232,31",
+  "currency": "EUR",
+  "invoice_date": "07-Dec-2026"
+ },
+ {
+  "invoice_id": "INV-5012",
+  "order_id": "ORD-1011",
+  "carrier_code": "KEX",
+  "type": "carrier_charge",
+  "amount": 184.03,
+  "currency": "USD",
+  "invoice_date": "12/08/2026"
+ },
+ {
+  "invoice_id": "INV-5013",
+  "order_id": "ORD-1012",
+  "carrier_code": "KEX",
+  "type": "carrier_charge",
+  "amount": "355,42",
+  "currency": "EUR",
+  "invoice_date": "08-Dec-2026"
+ },
+ {
+  "invoice_id": "INV-5014",
+  "order_id": "ORD-1013",
+  "carrier_code": "NLN",
+  "type": "carrier_charge",
+  "amount": 335.69,
+  "currency": "USD",
+  "invoice_date": "12/08/2026"
+ },
+ {
+  "invoice_id": "INV-5015",
+  "order_id": "ORD-1014",
+  "carrier_code": "NLN",
+  "type": "carrier_charge",
+  "amount": 152.33,
+  "currency": "USD",
+  "invoice_date": "12/09/2026"
+ },
+ {
+  "invoice_id": "INV-5016",
+  "order_id": "ORD-1015",
+  "carrier_code": "MRC",
+  "type": "carrier_charge",
+  "amount": 299.15,
+  "currency": "USD",
+  "invoice_date": "12/09/2026"
+ },
+ {
+  "invoice_id": "INV-5017",
+  "order_id": "ORD-1016",
+  "carrier_code": "MRC",
+  "type": "carrier_charge",
+  "amount": 168.5,
+  "currency": "USD",
+  "invoice_date": "12/09/2026"
+ },
+ {
+  "invoice_id": "INV-5018",
+  "order_id": "ORD-1017",
+  "carrier_code": "MRC",
+  "type": "carrier_charge",
+  "amount": "$197.51",
+  "currency": "USD",
+  "invoice_date": "12/10/2026"
+ },
+ {
+  "invoice_id": "INV-5019",
+  "order_id": "ORD-1018",
+  "carrier_code": "MRC",
+  "type": "carrier_charge",
+  "amount": 180.16,
+  "currency": "USD",
+  "invoice_date": "2026-12-10"
+ },
+ {
+  "invoice_id": "INV-5020",
+  "order_id": "ORD-1019",
+  "carrier_code": "MRC",
+  "type": "carrier_charge",
+  "amount": 195.98,
+  "currency": "USD",
+  "invoice_date": "12/10/2026"
+ },
+ {
+  "invoice_id": "INV-5021",
+  "order_id": "ORD-1019",
+  "carrier_code": "MRC",
+  "type": "carrier_charge",
+  "amount": 195.98,
+  "currency": "USD",
+  "invoice_date": "13-Dec-2026"
+ },
+ {
+  "invoice_id": "INV-5022",
+  "order_id": "ORD-1020",
+  "carrier_code": "BLH",
+  "type": "carrier_charge",
+  "amount": 157.86,
+  "currency": "GBP",
+  "invoice_date": "11-Dec-2026"
+ },
+ {
+  "invoice_id": "INV-5023",
+  "order_id": "ORD-1021",
+  "carrier_code": "NLN",
+  "type": "carrier_charge",
+  "amount": 414.53,
+  "currency": "USD",
+  "invoice_date": "11-Dec-2026"
+ },
+ {
+  "invoice_id": "INV-5024",
+  "order_id": "ORD-1022",
+  "carrier_code": "KEX",
+  "type": "carrier_charge",
+  "amount": "$385.74",
+  "currency": "USD",
+  "invoice_date": "2026-12-11"
+ },
+ {
+  "invoice_id": "INV-5025",
+  "order_id": "ORD-1023",
+  "carrier_code": "BLH",
+  "type": "carrier_charge",
+  "amount": "$184.20",
+  "currency": "USD",
+  "invoice_date": "2026-12-12"
+ },
+ {
+  "invoice_id": "INV-5026",
+  "order_id": "ORD-1024",
+  "carrier_code": "KEX",
+  "type": "carrier_charge",
+  "amount": 301.74,
+  "currency": "USD",
+  "invoice_date": "12/12/2026"
+ },
+ {
+  "invoice_id": "INV-5027",
+  "order_id": "ORD-1025",
+  "carrier_code": "MRC",
+  "type": "carrier_charge",
+  "amount": 224.59,
+  "currency": "USD",
+  "invoice_date": "2026-12-12"
+ },
+ {
+  "invoice_id": "INV-5028",
+  "order_id": "ORD-1026",
+  "carrier_code": "KEX",
+  "type": "carrier_charge",
+  "amount": "213,26",
+  "currency": "EUR",
+  "invoice_date": "12/13/2026"
+ },
+ {
+  "invoice_id": "INV-5029",
+  "order_id": "ORD-1026",
+  "carrier_code": "KEX",
+  "type": "carrier_charge",
+  "amount": "213,26",
+  "currency": "EUR",
+  "invoice_date": "12/16/2026"
+ },
+ {
+  "invoice_id": "INV-5030",
+  "order_id": "ORD-1027",
+  "carrier_code": "MRC",
+  "type": "carrier_charge",
+  "amount": "$73.68",
+  "currency": "USD",
+  "invoice_date": "2026-12-13"
+ },
+ {
+  "invoice_id": "INV-5031",
+  "order_id": "ORD-1028",
+  "carrier_code": "KEX",
+  "type": "carrier_charge",
+  "amount": "$243.15",
+  "currency": "USD",
+  "invoice_date": "13-Dec-2026"
+ },
+ {
+  "invoice_id": "INV-5032",
+  "order_id": "ORD-1029",
+  "carrier_code": "BLH",
+  "type": "carrier_charge",
+  "amount": 249.7,
+  "currency": "USD",
+  "invoice_date": "12/14/2026"
+ },
+ {
+  "invoice_id": "INV-5033",
+  "order_id": "ORD-1030",
+  "carrier_code": "MRC",
+  "type": "carrier_charge",
+  "amount": 165.77,
+  "currency": "USD",
+  "invoice_date": "2026-12-14"
+ },
+ {
+  "invoice_id": "INV-5034",
+  "order_id": "ORD-1031",
+  "carrier_code": "MRC",
+  "type": "carrier_charge",
+  "amount": 290.21,
+  "currency": "GBP",
+  "invoice_date": "2026-12-14"
+ },
+ {
+  "invoice_id": "INV-5035",
+  "order_id": "ORD-1032",
+  "carrier_code": "MRC",
+  "type": "carrier_charge",
+  "amount": "$220.15",
+  "currency": "USD",
+  "invoice_date": "2026-12-15"
+ },
+ {
+  "invoice_id": "INV-5036",
+  "order_id": "ORD-1033",
+  "carrier_code": "BLH",
+  "type": "carrier_charge",
+  "amount": 349.7,
+  "currency": "USD",
+  "invoice_date": "15-Dec-2026"
+ },
+ {
+  "invoice_id": "INV-5037",
+  "order_id": "ORD-1034",
+  "carrier_code": "NLN",
+  "type": "carrier_charge",
+  "amount": 315.09,
+  "currency": "GBP",
+  "invoice_date": "12/15/2026"
+ },
+ {
+  "invoice_id": "INV-5038",
+  "order_id": "ORD-1035",
+  "carrier_code": "KEX",
+  "type": "carrier_charge",
+  "amount": 127.33,
+  "currency": "USD",
+  "invoice_date": "12/16/2026"
+ },
+ {
+  "invoice_id": "INV-5039",
+  "order_id": "ORD-1037",
+  "carrier_code": "KEX",
+  "type": "carrier_charge",
+  "amount": 287.76,
+  "currency": "USD",
+  "invoice_date": "12/16/2026"
+ },
+ {
+  "invoice_id": "INV-5040",
+  "order_id": "ORD-1038",
+  "carrier_code": "BLH",
+  "type": "carrier_charge",
+  "amount": 120.4,
+  "currency": "USD",
+  "invoice_date": "2026-12-17"
+ },
+ {
+  "invoice_id": "INV-5041",
+  "order_id": "ORD-1039",
+  "carrier_code": "NLN",
+  "type": "carrier_charge",
+  "amount": "$262.60",
+  "currency": "USD",
+  "invoice_date": "12/17/2026"
+ },
+ {
+  "invoice_id": "INV-5042",
+  "order_id": "ORD-1040",
+  "carrier_code": "NLN",
+  "type": "carrier_charge",
+  "amount": 94.89,
+  "currency": "USD",
+  "invoice_date": "17-Dec-2026"
+ },
+ {
+  "invoice_id": "INV-5043",
+  "order_id": "ORD-1040",
+  "carrier_code": "NLN",
+  "type": "carrier_charge",
+  "amount": "$94.89",
+  "currency": "USD",
+  "invoice_date": "2026-12-20"
+ },
+ {
+  "invoice_id": "INV-5044",
+  "order_id": "ORD-1041",
+  "carrier_code": "BLH",
+  "type": "carrier_charge",
+  "amount": 275.93,
+  "currency": "USD",
+  "invoice_date": "2026-12-18"
+ },
+ {
+  "invoice_id": "INV-5045",
+  "order_id": "ORD-1042",
+  "carrier_code": "BLH",
+  "type": "carrier_charge",
+  "amount": "$112.76",
+  "currency": "USD",
+  "invoice_date": "12/18/2026"
+ },
+ {
+  "invoice_id": "INV-5046",
+  "order_id": "ORD-1043",
+  "carrier_code": "KEX",
+  "type": "carrier_charge",
+  "amount": 99.59,
+  "currency": "USD",
+  "invoice_date": "18-Dec-2026"
+ },
+ {
+  "invoice_id": "INV-5047",
+  "order_id": "ORD-1044",
+  "carrier_code": "KEX",
+  "type": "carrier_charge",
+  "amount": 298.15,
+  "currency": "USD",
+  "invoice_date": "12/19/2026"
+ },
+ {
+  "invoice_id": "INV-5048",
+  "order_id": "ORD-1045",
+  "carrier_code": "MRC",
+  "type": "carrier_charge",
+  "amount": 154.8,
+  "currency": "USD",
+  "invoice_date": "2026-12-19"
+ },
+ {
+  "invoice_id": "INV-5049",
+  "order_id": "ORD-1046",
+  "carrier_code": "NLN",
+  "type": "carrier_charge",
+  "amount": "$96.01",
+  "currency": "USD",
+  "invoice_date": "26-Dec-2026"
+ },
+ {
+  "invoice_id": "INV-5050",
+  "order_id": "ORD-1047",
+  "carrier_code": "MRC",
+  "type": "carrier_charge",
+  "amount": 304.79,
+  "currency": "USD",
+  "invoice_date": "2026-12-27"
+ },
+ {
+  "invoice_id": "INV-5051",
+  "order_id": "ORD-1048",
+  "carrier_code": "NLN",
+  "type": "carrier_charge",
+  "amount": "$189.89",
+  "currency": "USD",
+  "invoice_date": "2026-12-24"
+ },
+ {
+  "invoice_id": "INV-5052",
+  "order_id": "ORD-1049",
+  "carrier_code": "BLH",
+  "type": "carrier_charge",
+  "amount": 158.22,
+  "currency": "USD",
+  "invoice_date": "2026-12-25"
+ },
+ {
+  "invoice_id": "INV-5053",
+  "order_id": "ORD-1050",
+  "carrier_code": "KEX",
+  "type": "carrier_charge",
+  "amount": "$225.40",
+  "currency": "USD",
+  "invoice_date": "2026-12-26"
+ },
+ {
+  "invoice_id": "INV-5054",
+  "order_id": "ORD-1051",
+  "carrier_code": "BLH",
+  "type": "carrier_charge",
+  "amount": 173.06,
+  "currency": "USD",
+  "invoice_date": "27-Dec-2026"
+ },
+ {
+  "invoice_id": "INV-5055",
+  "order_id": "ORD-1052",
+  "carrier_code": "KEX",
+  "type": "carrier_charge",
+  "amount": 258.38,
+  "currency": "USD",
+  "invoice_date": "21-Dec-2026"
+ },
+ {
+  "invoice_id": "INV-5056",
+  "order_id": "ORD-1053",
+  "carrier_code": "NLN",
+  "type": "carrier_charge",
+  "amount": "$328.26",
+  "currency": "USD",
+  "invoice_date": "22-Dec-2026"
+ },
+ {
+  "invoice_id": "INV-5057",
+  "order_id": "ORD-1054",
+  "carrier_code": "KEX",
+  "type": "carrier_charge",
+  "amount": 350.12,
+  "currency": "USD",
+  "invoice_date": "12/22/2026"
+ },
+ {
+  "invoice_id": "INV-5058",
+  "order_id": "ORD-1055",
+  "carrier_code": "NLN",
+  "type": "carrier_charge",
+  "amount": 110.92,
+  "currency": "USD",
+  "invoice_date": "22-Dec-2026"
+ },
+ {
+  "invoice_id": "INV-5059",
+  "order_id": "ORD-1011",
+  "carrier_code": null,
+  "type": "refund_claim",
+  "amount": 40.0,
+  "currency": "USD",
+  "invoice_date": "12/26/2026"
+ },
+ {
+  "invoice_id": "INV-5060",
+  "order_id": "ORD-1024",
+  "carrier_code": null,
+  "type": "refund_claim",
+  "amount": 900.0,
+  "currency": "USD",
+  "invoice_date": "26-Dec-2026"
+ },
+ {
+  "invoice_id": "INV-5061",
+  "order_id": "ORD-1029",
+  "carrier_code": null,
+  "type": "refund_claim",
+  "amount": 185.0,
+  "currency": "USD",
+  "invoice_date": "26-Dec-2026"
+ },
+ {
+  "invoice_id": "INV-5062",
+  "order_id": "ORD-7702",
+  "carrier_code": "KEX",
+  "type": "carrier_charge",
+  "amount": "$268.40",
+  "currency": "USD",
+  "invoice_date": "12/19/2026"
+ },
+ {
+  "invoice_id": "INV-5063",
+  "order_id": "ORD-7703",
+  "carrier_code": "MRC",
+  "type": "carrier_charge",
+  "amount": 341.75,
+  "currency": "USD",
+  "invoice_date": "12/19/2026"
+ },
+ {
+  "invoice_id": "INV-5004",
+  "order_id": "ORD-1004",
+  "carrier_code": "NLN",
+  "type": "carrier_charge",
+  "amount": 229.88,
+  "currency": "USD",
+  "invoice_date": "05-Dec-2026"
+ },
+ {
+  "invoice_id": "INV-5021",
+  "order_id": "ORD-1019",
+  "carrier_code": "MRC",
+  "type": "carrier_charge",
+  "amount": 195.98,
+  "currency": "USD",
+  "invoice_date": "13-Dec-2026"
+ },
+ {
+  "invoice_id": "INV-5064",
+  "order_id": "ORD-1025",
+  "carrier_code": "KEX",
+  "type": "carrier_charge",
+  "amount": 21000,
+  "currency": "JPY",
+  "invoice_date": "19-Dec-2026"
+ },
+ {
+  "invoice_id": "INV-5065",
+  "order_id": "ORD-1042",
+  "carrier_code": "MRC",
+  "type": "carrier_charge",
+  "amount": "TBC",
+  "currency": "USD",
+  "invoice_date": "12/19/2026"
+ },
+ {
+  "invoice_id": "INV-5066",
+  "order_id": "",
+  "carrier_code": "NLN",
+  "type": "carrier_charge",
+  "amount": 154.2,
+  "currency": "USD",
+  "invoice_date": "12/19/2026"
+ }
+]
