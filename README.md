@@ -52,6 +52,7 @@ The sample has about 60 orders, so its total is not a forecast for the whole com
 | Part A, loading messy data | `data/raw/`, `swiftship/parse.py`, `swiftship/load.py` |
 | Part B, matching and dollar amounts | `swiftship/reconcile.py`, `swiftship/rules.py` |
 | Part C, root causes and emails | `swiftship/write_up.py`, `outputs/` |
+| Part D, handover for the VP of Operations | [`CUSTOMER_HANDOVER.md`](CUSTOMER_HANDOVER.md) |
 | Dashboard | `app.py`, `swiftship/paper.py`, `page/` |
 | Stretch: fix and replay, dirty feed, decisions, AI wording | `swiftship/actions.py`, `swiftship/feed.py`, `swiftship/ai.py` |
 
