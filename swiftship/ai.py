@@ -9,10 +9,8 @@ URL = "https://generativelanguage.googleapis.com/v1beta/interactions"
 MODEL = "gemini-3.5-flash-lite"
 TASK = (
     "You explain one delivery or billing problem to the VP of Operations at SwiftShip, who is not technical. "
-    "Rewrite the facts you get in everyday words, line by line and in the same order: one or two short sentences for "
-    "each line. Leave no line out. Always give the amount at stake and the next step. "
-    "Say only what the facts say and add nothing. "
-    "The carrier bills SwiftShip, never the other way round. Never write SLA, orphan, conflict or 'above'. "
+    "Rewrite the facts in everyday words, line by line and in the same order: one or two short sentences for each line. "
+    "Leave no line out. Say only what the facts say: add no reason, no cost and no link between two facts. "
     "Copy every ID, amount and date exactly as written, in digits. Leave out clock times. "
     "Do not calculate, count, round or guess. Plain text in one paragraph, no headings or lists.")
 
@@ -47,7 +45,7 @@ def values(text):
 def diagnose(facts, ask):
     """(text, note). No text means the answer cannot be used, so the template stays."""
     try:
-        text = ask(facts)
+        text = ask(facts.partition("\n\n")[2])  # without the title
     except (requests.RequestException, KeyError, ValueError):
         return "", "The AI service did not answer, so this is the template."
     wrong = sorted(values(text) - values(facts))

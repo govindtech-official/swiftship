@@ -116,7 +116,8 @@ def check_claim(claim, owed):
         return None
     reason = f"the late penalty is only {usd(owed)}" if owed else "the order was not late"
     return ("claim too high", extra,
-            f"{claim['invoice_id']} claims {usd(claim['usd_cents'])}, but {reason}. {usd(extra)} is not supported.")
+            f"The customer claims {usd(claim['usd_cents'])} on {claim['invoice_id']}, but {reason}. "
+            f"{usd(extra)} is not supported.")
 
 
 def reconcile(con):

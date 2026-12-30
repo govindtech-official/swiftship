@@ -18,7 +18,7 @@ CAUSES = {
 ADVICE = {
     "overdue": "Call the carrier today for a delivery time and tell the customer.",
     "stalled": "Ask the carrier to find the shipment today, before more penalty builds up.",
-    "delivered late": "Credit the customer, and use the scan times above to raise the delay with the carrier.",
+    "delivered late": "Credit the customer, and show the carrier these scan times when you raise the delay.",
     "above contract": "Pay the contracted amount only and dispute the rest.",
     "billed twice": "Do not pay the second invoice.",
     "cancelled order": "Do not pay. Ask the carrier to void the invoice.",
@@ -52,22 +52,24 @@ def why_late(events, carrier, delivered):
     (start, status, event), (stop, next_status, _) = gap
     hours = int((stop - start).total_seconds() // 3600)
     note = event["note"] or next((e["note"] for e in events if e["note"]), "")
-    return (f"The shipment was stuck at {event['location']}. There was no scan for {hours} hours, from {status} ({show(start)}) "
+    return (f"The shipment was stuck at {event['location']} with no scan for {hours} hours, from {status} ({show(start)}) "
             f"to {next_status} ({show(stop)})." + (f" {carrier}'s reason: {note.lower()}." if note else ""))
 
 
 def root_cause(con, x):
     order, events, bills = story(con, x["order_id"])
     delivered = first_delivery(events)
+    carrier = CARRIERS.get(x["carrier"], "The carrier")
     late = x["type"] in ("SLA breach", "Stalled shipment")
-    cause = why_late(events, CARRIERS.get(x["carrier"], "The carrier"), delivered) if late else CAUSES[x["subtype"]]
+    cause = why_late(events, carrier, delivered) if late else CAUSES[x["subtype"]]
     lines = [f"{x['order_id']} ({x['type']}, {usd(x['impact_cents'])})",
              f"What happened: {x['detail']}", f"Root cause: {cause}"]
     if order and not late:
         arrived = f"delivered {show(delivered)}" if delivered else "no delivery scan"
         lines.append(f"Delivery record: Promised by the end of {show_day(order['promised_date'])}, {arrived}.")
     if order:
-        billed = "; ".join(f"{b['invoice_id']} for {usd(b['usd_cents'])}" for b in bills) or "no invoice yet"
+        billed = " and ".join(f"{b['invoice_id']} for {usd(b['usd_cents'])}" for b in bills)
+        billed = f"{carrier} billed {billed}" if bills else "No invoice yet"
         lines.append(f"Invoiced against contracted: {billed}, against a contracted {usd(order['contract_cents'])}.")
     lines.append(f"Next step: {ADVICE[x['subtype']]}")
     return "\n\n".join(lines)
