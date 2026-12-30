@@ -8,7 +8,8 @@ from .rules import CARRIERS
 URL = "https://generativelanguage.googleapis.com/v1beta/interactions"
 MODEL = "gemini-3.5-flash-lite"
 TASK = (
-    "You explain one delivery or billing problem to a VP of Operations who is not technical. "
+    "You explain one delivery or billing problem to the VP of Operations at SwiftShip, who is not technical. "
+    "The carrier bills SwiftShip for every delivery. When one is late, SwiftShip owes the customer a penalty. "
     "Write 5 short sentences of at most 20 words each: what happened, the root cause, what was billed against the "
     "contracted rate, what the problem costs, what to do next. "
     "Use everyday words. Never write SLA, orphan, conflict or 'above'. "

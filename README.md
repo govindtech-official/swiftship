@@ -119,4 +119,4 @@ The brief does not set these. They are all in `swiftship/rules.py`.
 - An order that arrives again with different details goes to quarantine. A person decides if it replaces the old one.
 - A second carrier charge on the same order is treated as a repeat bill. A real extra charge would need its own type.
 - If a carrier's feed stops, its shipments start to look stalled. The Quarantine tab shows when each carrier last sent an update.
-- The AI check finds values that are not in the facts. It cannot find a correct value in the wrong place, so the facts stay one click away.
+- The AI check finds values that are not in the facts. It cannot find a correct value in the wrong place, or a wrong word next to it, so the facts stay one click away.
