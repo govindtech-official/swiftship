@@ -76,7 +76,7 @@ def check_stalled(order, events, owed):
     ahead = (f"A further {usd(left)} of penalty can still be avoided." if left
              else "The late penalty has already reached its limit.")
     return ("stalled", left,
-            f"Last update was '{plain(events[-1]['status'])}' at {show(last)}, {int(quiet.total_seconds() // 3600)} hours before "
+            f"The last scan said '{plain(events[-1]['status'])}' at {show(last)}, {int(quiet.total_seconds() // 3600)} hours before "
             f"the export. {ahead}")
 
 

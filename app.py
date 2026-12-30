@@ -1,6 +1,7 @@
 import os
 import re
 import tempfile
+from concurrent.futures import ThreadPoolExecutor
 from html import escape
 from pathlib import Path
 from uuid import uuid4
@@ -177,7 +178,9 @@ def words_tab():
                                   "is checked. If one is not in the records, the template is shown instead.")
     with st.spinner("Waiting for the AI"):
         facts = [write_up.root_cause(con, x) for x in write_up.top_exceptions(con)]
-        causes = [paper.cause(f, ai.diagnose(f, ask_ai) if use_ai else None) for f in facts]
+        with ThreadPoolExecutor() as pool:  # all at once, one after the other took 15 seconds
+            answers = pool.map(lambda f: ai.diagnose(f, ask_ai), facts) if use_ai else [None] * len(facts)
+        causes = [paper.cause(f, answer) for f, answer in zip(facts, answers)]
     html(f"<div class='causes'>{''.join(causes)}</div>")
     emails = {"Carrier dispute notice": write_up.carrier_email(con), "Customer update": write_up.customer_email(con)}
     for column, (title, words) in zip(st.columns(2, gap="medium"), emails.items()):

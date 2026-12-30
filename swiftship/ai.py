@@ -14,7 +14,12 @@ TASK = (
     "Copy every ID, amount and date exactly as written, in digits. Leave out clock times. "
     "Do not calculate, count, round or guess. Plain text in one paragraph, no headings or lists.")
 
-DIGITS = {word: str(n) for n, word in enumerate("two three four five six seven eight nine ten".split(), 2)}
+WORDS = {word: n for n, word in enumerate(
+    "one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen seventeen eighteen "
+    "nineteen".split(), 1)}
+WORDS |= {word: n * 10 for n, word in enumerate("twenty thirty forty fifty sixty seventy eighty ninety".split(), 2)}
+NUMBER = "(?:" + "|".join([*WORDS, "hundred"]) + ")"
+SPELLED = re.compile(rf"\b{NUMBER}(?:[\s-]+(?:and\s+)?{NUMBER})*\b", re.I)
 VALUE = re.compile(r"(?:ORD-|INV-|EVT-|\$)?\d[\d,]*(?:\.\d+)?")
 
 
@@ -35,10 +40,16 @@ def ask(facts, key):
     return text
 
 
+def in_digits(match):
+    """'one hundred and twenty-four' becomes '124'"""
+    number = 0
+    for word in re.findall("[a-z]+", match[0].lower()):
+        number = number * 100 if word == "hundred" else number + WORDS.get(word, 0)
+    return match[0] if number == 1 else str(number)  # "one" is often not a number
+
+
 def values(text):
-    for word, digit in DIGITS.items():
-        text = re.sub(rf"\b{word}\b", digit, text, flags=re.I)
-    found = {v.replace(",", "").lstrip("0") for v in VALUE.findall(text)}
+    found = {v.replace(",", "").lstrip("0") for v in VALUE.findall(SPELLED.sub(in_digits, text))}
     return found | {name for name in CARRIERS.values() if name in text}
 
 

@@ -10,14 +10,16 @@ def facts(full):
 
 
 def test_an_answer_with_the_right_values_is_used(facts):
-    answer = ("ORD-1019 arrived five days late, on December 14, 2026. It sat at Reno NV for 124 hours with Meridian Cargo. "
-              "You owe the customer $1,445.04.")
+    answer = ("ORD-1019 arrived five days late, on December 14, 2026. It sat at Reno NV for one hundred and twenty-four hours "
+              "with Meridian Cargo. No one scanned it. You owe the customer $1,445.04.")
     assert ai.diagnose(facts, lambda f: answer)[0] == answer
 
 
 @pytest.mark.parametrize("answer,wrong", [
     ("ORD-1019 costs $1,445.", "$1445"), ("ORD-1016 is late.", "ORD-1016"), ("INV-5099 is wrong.", "INV-5099"),
-    ("It was six days late.", "6"), ("It arrived on 15 Dec.", "15"), ("Kestrel Express lost it.", "Kestrel Express")])
+    ("It was six days late.", "6"), ("It sat for seventy hours.", "70"), ("It sat for ninety-three hours.", "93"),
+    ("You owe seven hundred eighty-six dollars.", "786"), ("It arrived on 15 Dec.", "15"),
+    ("Kestrel Express lost it.", "Kestrel Express")])
 def test_a_wrong_value_means_the_template_stays(facts, answer, wrong):
     text, note = ai.diagnose(facts, lambda f: answer)
     assert text == "" and note.endswith(f"Not in the records: {wrong}.")
