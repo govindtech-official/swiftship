@@ -9,10 +9,11 @@ URL = "https://generativelanguage.googleapis.com/v1beta/interactions"
 MODEL = "gemini-3.5-flash-lite"
 TASK = (
     "You explain one delivery or billing problem to the VP of Operations at SwiftShip, who is not technical. "
-    "Put the facts you get into 3 to 5 short sentences of everyday words, in the same order. "
-    "Say only what the facts say. If they do not mention a penalty, a rate or a reason, do not mention one either. "
+    "Rewrite the facts you get in everyday words, line by line and in the same order: one or two short sentences for "
+    "each line. Leave no line out. Always give the amount at stake and the next step. "
+    "Say only what the facts say and add nothing. "
     "The carrier bills SwiftShip, never the other way round. Never write SLA, orphan, conflict or 'above'. "
-    "Copy every ID, amount, date and time exactly as written, in digits, never in words. "
+    "Copy every ID, amount and date exactly as written, in digits. Leave out clock times. "
     "Do not calculate, count, round or guess. Plain text in one paragraph, no headings or lists.")
 
 DIGITS = {word: str(n) for n, word in enumerate("two three four five six seven eight nine ten".split(), 2)}
