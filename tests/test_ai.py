@@ -43,8 +43,20 @@ def test_the_answer_is_read_without_the_thinking(monkeypatch):
     assert ai.ask("facts", "key") == "It was late."
 
 
-def reply(monkeypatch, body):
-    answer = requests.Response()
-    answer.status_code = 200
-    answer.json = lambda: body
-    monkeypatch.setattr(requests, "post", lambda *args, **kwargs: answer)
+@pytest.mark.parametrize("busy,answer", [(2, "It was late."), (3, "")])
+def test_a_busy_service_is_asked_three_times(monkeypatch, busy, answer):
+    reply(monkeypatch, {"status": "completed", "steps": [
+        {"type": "model_output", "content": [{"type": "text", "text": "It was late."}]}]}, busy)
+    monkeypatch.setattr(ai, "sleep", lambda seconds: None)
+    assert ai.diagnose("facts", lambda f: ai.ask(f, "key"))[0] == answer
+
+
+def reply(monkeypatch, body, busy=0):
+    codes = iter([503] * busy + [200])
+
+    def post(*args, **kwargs):
+        answer = requests.Response()
+        answer.status_code = next(codes)
+        answer.json = lambda: body
+        return answer
+    monkeypatch.setattr(requests, "post", post)

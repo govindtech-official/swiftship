@@ -1,4 +1,5 @@
 import re
+from time import sleep
 
 import requests
 
@@ -8,7 +9,9 @@ URL = "https://generativelanguage.googleapis.com/v1beta/interactions"
 MODEL = "gemini-3.5-flash-lite"
 TASK = (
     "You explain one delivery or billing problem to a VP of Operations who is not technical. "
-    "In 3 or 4 short sentences say what happened, the root cause, what it costs and what to do next. "
+    "Write 5 short sentences of at most 20 words each: what happened, the root cause, what was billed against the "
+    "contracted rate, what the problem costs, what to do next. "
+    "Use everyday words. Never write SLA, orphan, conflict or 'above'. "
     "Use only the facts given. Copy every ID, amount, date and time exactly as written. "
     "Do not calculate, count, round or guess. Plain text in one paragraph, no headings or lists.")
 
@@ -17,9 +20,13 @@ VALUE = re.compile(r"(?:ORD-|INV-|EVT-|\$)?\d[\d,]*(?:\.\d+)?")
 
 
 def ask(facts, key):
-    reply = requests.post(URL, timeout=20, headers={"x-goog-api-key": key, "Api-Revision": "2026-05-20"}, json={
-        "model": MODEL, "system_instruction": TASK, "input": facts, "store": False,
-        "generation_config": {"max_output_tokens": 1000}})
+    for pause in (1, 3, 0):
+        reply = requests.post(URL, timeout=20, headers={"x-goog-api-key": key, "Api-Revision": "2026-05-20"}, json={
+            "model": MODEL, "system_instruction": TASK, "input": facts, "store": False,
+            "generation_config": {"max_output_tokens": 1000}})
+        if reply.status_code not in (429, 500, 503):
+            break
+        sleep(pause)  # busy, so wait and ask again
     reply.raise_for_status()
     answer = reply.json()
     text = " ".join(part["text"] for step in answer["steps"] if step["type"] == "model_output"
