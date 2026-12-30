@@ -3,6 +3,9 @@
 SwiftShip keeps its orders, carrier tracking and bills in three systems that do not talk to each other.
 This project loads all three, matches them with fixed rules, and puts a dollar amount on every late delivery, wrong bill, stuck shipment and record that does not match.
 
+**Live dashboard: https://swiftship.streamlit.app**
+No login needed. If nobody has used it for some hours it goes to sleep: press the button on the page and give it a minute.
+
 ![The dashboard](docs/dashboard.png)
 
 SwiftShip is an assignment scenario. All companies, orders and amounts are made up.
